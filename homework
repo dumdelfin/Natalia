@@ -1,0 +1,17 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+namespace CharacterInformation
+static void Main (string [] args)
+int age = 30;
+int health = 50;
+int armor = 20;
+string name = "введите имя";
+string birthday = "дата рождения";
+bool canChangeClothers = true;
+bool canChangeHairstyle = false;
+char quest = '?';
+char talk = 'X'
+float f impactForse = 5.2 f;
